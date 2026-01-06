@@ -1,0 +1,5 @@
+student_id,outcome_type,outcome_name,outcome_tier,decision_year,starting_context,mosaic_support,outcome_notes
+A2,internship,Northrop Grumman,Tier 1,2024,STEM-focused,"application support, resume prep, course selection guidance",2 year elite internship with opportunity to secure internship during summer going into freshman year of college
+A2,college acceptance,Embry Riddle,Tier 3,2025,"minority, middle-income","sat prep, college counseling",safety school
+A2,college acceptance,University of Rhode Island,Tier 3,2025,"minority, middle-income","sat prep, college counseling",safety school
+A5,college acceptance,Stanford University,Tier 1,2025,upper-income,sat prep,early action

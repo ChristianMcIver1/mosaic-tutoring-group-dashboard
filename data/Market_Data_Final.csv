@@ -1,0 +1,5 @@
+company,avg_program_cost,hours_included,cost_per_hour,delivery_model,financial_strain,source
+Mosaic Tutoring Group,800,32,25.0,"full SAT program, materials included, 1-on-1 environment, up to 3 students max",low,www.mosaictutoringgroup.com
+Mathnasium,1850,28,66.07,"math section only, materials included, 3 students per class",medium,https://www.mathnasium.com/math-centers/monroe/events/376
+Princeton Review,3150,18,175.0,"full SAT program, higher score guarantee, materials included, classroom environment ",high,https://www.princetonreview.com/college/sat-tutoring-course?exid=b73a4854-127f-4bd4-b158-6b86941a8f98&exdt=2&gad_source=1&gclid=CjwKCAjw68K4BhAuEiwAylp3ks0KcjSz_dhV2LZ5Lel3tsIsVK8WUoePM3HeYZX8G6aKDOfudQZkxBoC410QAvD_BwE
+Kaplan,1999,10,199.9,"full SAT program, higher score guarantee, materials included, classroom environment",high,https://www.kaptest.com/sat/courses/sat-tutoring

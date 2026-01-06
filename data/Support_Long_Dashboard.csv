@@ -1,0 +1,9 @@
+student_id,outcome_type,outcome_name,outcome_tier,decision_year,support_type
+A2,internship,Northrop Grumman,Tier 1,2024,application support
+A2,internship,Northrop Grumman,Tier 1,2024,resume prep
+A2,internship,Northrop Grumman,Tier 1,2024,course selection guidance
+A2,college acceptance,Embry Riddle,Tier 3,2025,sat prep
+A2,college acceptance,Embry Riddle,Tier 3,2025,college counseling
+A2,college acceptance,University of Rhode Island,Tier 3,2025,sat prep
+A2,college acceptance,University of Rhode Island,Tier 3,2025,college counseling
+A5,college acceptance,Stanford University,Tier 1,2025,sat prep
